@@ -128,3 +128,4 @@
 - 2026-11-30 | 美联储11-13《金融稳定报告》:纽约联储市场联系人调查(约23人)87%将AI列为显著风险(春季50%/20人);AI算力债务超6,800亿美元、表外承诺超3万亿、大银行敞口近1万亿(均二手转述,未读原页面);未找到具名反驳 | Federal Reserve / CNBC / American Banker / stockanalysis | Minsky金融不稳定假说(相容)
 - 2026-12-01 | 美联储理事Barr 11-12耶鲁演讲《American Inequality and the Future of AI》:SCF 2025不平等基线、劳动份额52.8%(2026Q2)、两情景(广泛扩散vs少数平台捕获),无具体政策;读讲稿网页版未读PDF;对照ITIF Long(劳动份额稳定)与Elsby等测量争议,未找到对演讲的具名回应 | Federal Reserve / ITIF / Brookings / NBER(摘要) | Acemoglu-Restrepo任务框架(相容未检验)
 - 2026-12-03 | RAISE US×Burning Glass《Fewer Rungs, New Bridges》(11-23):AI重度暴露行业早期招聘比2021-26均值低3-8%、白领较趋势缺约150万(反事实)、98条职业桥梁;未读PDF与方法,仅读BGI页面/Axios/AI Weekly转述;对照EIG利率解释与Humlum/Brynjolfsson | Burning Glass / RAISE US / Axios / EIG / NPR(二手) | 无
+- 2026-12-04 | Challenger Gray 10月报告(约11-05):总裁员43,994(同比-71%),AI归因仅1,265(年内最低),经济状况类累计130,531超过AI(1-10月AI累计121,401);未读原报告,仅读TheStreet Pro与HCAmag;与10-07/11-06同一数据系列的新一期;对照Lightcast Magrini | Challenger Gray & Christmas / TheStreet Pro / HCAmag(二手) | 无
