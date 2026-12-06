@@ -130,3 +130,4 @@
 - 2026-12-03 | RAISE US×Burning Glass《Fewer Rungs, New Bridges》(11-23):AI重度暴露行业早期招聘比2021-26均值低3-8%、白领较趋势缺约150万(反事实)、98条职业桥梁;未读PDF与方法,仅读BGI页面/Axios/AI Weekly转述;对照EIG利率解释与Humlum/Brynjolfsson | Burning Glass / RAISE US / Axios / EIG / NPR(二手) | 无
 - 2026-12-04 | Challenger Gray 10月报告(约11-05):总裁员43,994(同比-71%),AI归因仅1,265(年内最低),经济状况类累计130,531超过AI(1-10月AI累计121,401);未读原报告,仅读TheStreet Pro与HCAmag;与10-07/11-06同一数据系列的新一期;对照Lightcast Magrini | Challenger Gray & Christmas / TheStreet Pro / HCAmag(二手) | 无
 - 2026-12-05 | Brookings Litan(10-30)AI转型保险(工资保险+培训账户+入门抵免,6%失业率下约600亿美元/年)与Equitable Growth Leibenluft&Sperling(11-23)五项建议;后者PDF无法解析仅读搜索摘要;对照Kovak/Dutta-Gupta(Governing)对工资保险证据外推的质疑 | Brookings / Equitable Growth / Governing(部分二手) | 无
+- 2026-12-06 | SCSP×NVIDIA AI与未来工作任务组最终报告(12-02):19条建议、区域触发器、无金额;引Ramp×Revelio 21,559家公司(重度采用者员工+10.2%,非因果);未读原报告,仅读Revelio与unite.ai;对照Live in the Future 3月批评(针对框架),未找到对最终建议的具名批评 | SCSP / NVIDIA / Revelio Labs / unite.ai(二手) | 无
